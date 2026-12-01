@@ -1,105 +1,12 @@
 {
  "meta": {
-  "date": "2026-11-30",
-  "scanned": 356,
-  "sources": 19,
-  "kept": 26,
-  "new": 8
+  "date": "2026-12-01",
+  "scanned": 245,
+  "sources": 16,
+  "kept": 23,
+  "new": 2
  },
  "jobs": [
-  {
-   "id": "ce71c84572b5",
-   "area": "grafico",
-   "checked": "2026-11-30",
-   "company": "Superside",
-   "contract": "contrato",
-   "elig": "latam",
-   "found": "2026-11-24",
-   "lang": "en",
-   "location": "América Latina",
-   "mode": "remoto",
-   "posted": "2026-11-23",
-   "reqs": [
-    "Portfólio com pensamento conceitual e acabamento visual em marca, campanha e digital",
-    "Uso diário de ferramentas de IA generativa no processo criativo",
-    "Domínio de Adobe Creative Suite e Figma",
-    "Base sólida em tipografia, layout, cor e hierarquia visual",
-    "Inglês escrito e falado para interpretar briefings e defender decisões de design"
-   ],
-   "source": "Jobicy",
-   "summary_pt": "Peças de marca, campanha e digital para clientes globais, usando IA generativa junto com o ofício tradicional de design.",
-   "title": "Creative (Graphic Designer)",
-   "title_pt": "Criativo (Designer Gráfico)",
-   "tools": [
-    "Adobe Creative Suite",
-    "Figma",
-    "IA generativa"
-   ],
-   "url": "https://jobicy.com/jobs/153808-creative-graphic-designer",
-   "work_lang": "inglês"
-  },
-  {
-   "id": "b60a51596e6c",
-   "area": "direcao",
-   "checked": "2026-11-30",
-   "company": "Superside",
-   "contract": "contrato",
-   "elig": "latam",
-   "found": "2026-11-24",
-   "lang": "en",
-   "location": "América Latina",
-   "mode": "remoto",
-   "posted": "2026-11-22",
-   "reqs": [
-    "5 anos ou mais como líder de criação, guiando equipes multidisciplinares",
-    "Portfólio em marca, apresentações e publicidade, com exemplos de trabalho apoiado por IA",
-    "Domínio avançado de Adobe Creative Suite, Figma e ferramentas de apresentação",
-    "Experiência em conduzir projetos e orientar outros designers",
-    "Inglês excelente"
-   ],
-   "source": "Jobicy",
-   "summary_pt": "Lidera uma equipe criativa global em marca e anúncios, orienta designers e incorpora ferramentas de IA ao processo.",
-   "title": "Lead Creative",
-   "title_pt": "Líder de Criação",
-   "tools": [
-    "Adobe Creative Suite",
-    "Figma",
-    "IA generativa"
-   ],
-   "url": "https://jobicy.com/jobs/163833-lead-creative",
-   "work_lang": "inglês"
-  },
-  {
-   "id": "e9159ecb64c3",
-   "area": "direcao",
-   "checked": "2026-11-30",
-   "company": "Superside",
-   "contract": "contrato",
-   "elig": "latam",
-   "found": "2026-11-24",
-   "lang": "en",
-   "location": "América Latina",
-   "mode": "remoto",
-   "posted": "2026-11-22",
-   "reqs": [
-    "5 anos ou mais como líder de criação, guiando equipes multidisciplinares",
-    "Portfólio forte em marca, apresentações e publicidade, com trabalho apoiado por IA",
-    "Domínio avançado de Adobe Creative Suite e Figma",
-    "Dar e receber feedback com clareza e conduzir conversas criativas e estratégicas com clientes",
-    "Inglês excelente"
-   ],
-   "source": "Jobicy",
-   "summary_pt": "Conduz equipe criativa distribuída em marca, anúncios e apresentações, combinando mão na massa e mentoria.",
-   "title": "Creative Director / Associate Creative Director",
-   "title_pt": "Diretor de Criação / Diretor de Criação Associado",
-   "tools": [
-    "Adobe Creative Suite",
-    "Figma",
-    "IA generativa"
-   ],
-   "url": "https://jobicy.com/jobs/163825-creative-director-associate-creative-director",
-   "work_lang": "inglês"
-  },
   {
    "id": "ff625ccb2433",
    "area": "uiux",
@@ -403,77 +310,6 @@
    ],
    "url": "https://uiuxjobsboard.com/job/1698526-remote-latin-america-senior-product-designer",
    "work_lang": "inglês"
-  },
-  {
-   "id": "dde58b85e0ef",
-   "apply": "Botão Candidatar-me no InfoJobs.",
-   "area": "grafico",
-   "checked": "2026-11-30",
-   "company": "Consultoria Acerta",
-   "contract": "contrato",
-   "elig": "br",
-   "found": "2026-11-25",
-   "lang": "pt",
-   "location": "Brasil",
-   "mode": "remoto",
-   "note": "O cabeçalho indica Rio de Janeiro, mas o anúncio diz 100% home office.",
-   "pay": "R$ 2.500/mês",
-   "posted": "2026-11-16",
-   "reqs": [
-    "Formação superior em Design ou área afim",
-    "Identidade visual, branding, tipografia, composição e diagramação",
-    "Portfólio atualizado",
-    "Noções de motion design e edição de vídeo"
-   ],
-   "source": "InfoJobs",
-   "summary_pt": "Peças digitais e impressas, identidades visuais e campanhas para uma empresa de marketing, como prestador de serviços em período integral.",
-   "title": "Designer Gráfico Jr.",
-   "title_pt": "Designer Gráfico Júnior",
-   "tools": [
-    "Adobe Illustrator",
-    "Photoshop",
-    "InDesign",
-    "After Effects",
-    "Premiere",
-    "Canva"
-   ],
-   "url": "https://www.infojobs.com.br/vaga-de-designer-grafico-em-rio-janeiro__12223126.aspx",
-   "work_lang": "português"
-  },
-  {
-   "id": "911e416a23aa",
-   "apply": "Candidatura pelo botão \"Candidatar-me\" na própria página do InfoJobs.",
-   "area": "grafico",
-   "checked": "2026-11-30",
-   "company": "Consultoria Acerta",
-   "contract": "estagio",
-   "elig": "br",
-   "found": "2026-11-25",
-   "lang": "pt",
-   "location": "Brasil",
-   "mode": "remoto",
-   "note": "O cabeçalho indica Rio de Janeiro, mas o anúncio diz 100% home office. Exige estar cursando Design a partir do 6º período; jornada de meio período.",
-   "pay": "R$ 1.400/mês",
-   "posted": "2026-11-16",
-   "reqs": [
-    "Estar cursando Design ou Design Gráfico, a partir do 6º período",
-    "Domínio de Photoshop, Illustrator e InDesign",
-    "Uso de Canva",
-    "Interesse em identidade visual, branding e design editorial",
-    "Motion design é diferencial"
-   ],
-   "source": "InfoJobs",
-   "summary_pt": "Estágio em design em empresa de marketing, anunciado como 100% home office.",
-   "title": "Estagiário De Design Gráfico",
-   "title_pt": "Estagiário de Design Gráfico",
-   "tools": [
-    "Adobe Photoshop",
-    "Adobe Illustrator",
-    "Adobe InDesign",
-    "Canva"
-   ],
-   "url": "https://www.infojobs.com.br/vaga-de-estagiario-design-grafico-em-rio-janeiro__12223111.aspx",
-   "work_lang": "português"
   },
   {
    "id": "65ca736f6f79",
@@ -865,6 +701,76 @@
    ],
    "url": "https://himalayas.app/companies/ci-t/jobs/job-32723-mid-level-ux-ui-designer-brazil-vaga-afirmativa-para-mulheres?utm_source=api",
    "work_lang": "português"
+  },
+  {
+   "id": "fb81b5a4399e",
+   "apply": "Candidatura pelo botão de inscrição na página do anúncio no Jobicy.",
+   "area": "grafico",
+   "checked": "2026-12-01",
+   "company": "Truelogic",
+   "contract": "contrato",
+   "elig": "latam",
+   "found": "2026-12-01",
+   "lang": "en",
+   "location": "América Latina",
+   "mode": "remoto",
+   "note": "Exige morar na América Latina e ter disponibilidade no fuso do Pacífico (EUA), cerca de 5 horas atrás de Brasília. Contratação pela Truelogic para uma agência cliente.",
+   "posted": "2026-12-01",
+   "reqs": [
+    "Domínio avançado de Figma e/ou Sketch, com bibliotecas grandes de componentes",
+    "Portfólio de produção digital: banners, e-mails e landing pages em vários tamanhos de tela",
+    "Conhecimento de design systems e especificações técnicas",
+    "Atenção rigorosa a detalhes e ritmo alto de produção",
+    "Inglês avançado, falado e escrito",
+    "Morar na América Latina e trabalhar no fuso do Pacífico"
+   ],
+   "source": "Jobicy",
+   "summary_pt": "Designer de produção para agência criativa: adapta layouts em banners, e-mails e landing pages para vários formatos, com arquivos organizados e fiéis ao design system.",
+   "title": "Senior Production Designer - Advertising",
+   "title_pt": "Designer de Produção Sênior (Publicidade)",
+   "tools": [
+    "Figma",
+    "Sketch",
+    "Adobe Creative Cloud",
+    "HTML e CSS (diferencial)"
+   ],
+   "url": "https://jobicy.com/jobs/165107-senior-production-designer-advertising",
+   "work_lang": "inglês"
+  },
+  {
+   "id": "afcf819345c7",
+   "apply": "Candidatura pelo link de inscrição na página do anúncio no We Work Remotely.",
+   "area": "uiux",
+   "checked": "2026-12-01",
+   "company": "MetaMask",
+   "contract": "clt",
+   "elig": "latam",
+   "found": "2026-12-01",
+   "lang": "en",
+   "location": "EUA, Canadá, EMEA e América Latina",
+   "mode": "remoto",
+   "note": "O anúncio lista remoto nos EUA, Canadá, EMEA e América Latina. Pede designer que também programa (React). A faixa salarial vale só para os EUA; fora deles é definida na entrevista.",
+   "pay": "US$ 125–195 mil/ano (faixa para os EUA)",
+   "posted": "2026-12-01",
+   "reqs": [
+    "Portfólio de produtos de consumo já lançados, de preferência em fintech, bancos ou pagamentos",
+    "Fluência em front-end, com código já integrado em produção (React ou React Native)",
+    "Uso diário de agentes de IA no fluxo de trabalho",
+    "Alto nível de design visual e de interação",
+    "Experiência com fluxos sensíveis: cadastro, KYC, pagamentos e movimentação de dinheiro",
+    "Autonomia para agir sem briefing fechado"
+   ],
+   "source": "We Work Remotely",
+   "summary_pt": "Designer de produto sênior para a área de dinheiro da MetaMask (conta, cartão, pagamentos), que também entrega front-end em produção usando agentes de IA.",
+   "title": "Product Designer, Money",
+   "title_pt": "Product Designer, Money (produtos financeiros)",
+   "tools": [
+    "React",
+    "React Native",
+    "Agentes de IA"
+   ],
+   "url": "https://weworkremotely.com/remote-jobs/metamask-product-designer-money",
+   "work_lang": "inglês"
   }
  ]
 }
