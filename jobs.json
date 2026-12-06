@@ -1,10 +1,10 @@
 {
  "meta": {
   "date": "2026-12-06",
-  "scanned": 390,
-  "sources": 27,
-  "kept": 29,
-  "new": 7
+  "scanned": 407,
+  "sources": 29,
+  "kept": 31,
+  "new": 9
  },
  "jobs": [
   {
@@ -989,6 +989,68 @@
     "IA generativa"
    ],
    "url": "https://trampos.co/oportunidades/775261-designer-grafico?locale=pt-BR",
+   "work_lang": "português"
+  },
+  {
+   "id": "45b5103c1da9",
+   "apply": "Candidatura pelo formulário da página do anúncio no Ashby.",
+   "area": "uiux",
+   "checked": "2026-12-06",
+   "company": "Pragmatike",
+   "contract": "contrato",
+   "elig": "multi",
+   "found": "2026-12-06",
+   "lang": "en",
+   "location": "Brasil, Argentina ou Colômbia",
+   "mode": "remoto",
+   "note": "Remoto a partir do Brasil, da Argentina ou da Colômbia. Prestador independente em tempo integral, para um cliente da Pragmatike.",
+   "posted": "2026-12-02",
+   "reqs": [
+    "3 anos ou mais em UX/UI, web design ou design de produto",
+    "Portfólio com sites, de preferência de hotelaria, viagem ou bem-estar",
+    "Bom olho para tipografia, espaçamento, imagem e layout",
+    "Processo completo, de wireframes à interface final e handoff",
+    "Inglês fluente"
+   ],
+   "source": "Remote Rocketship",
+   "summary_pt": "Liderar o redesign completo do site de um grupo de hotéis boutique focado em bem-estar, do wireframe à interface final e entrega aos desenvolvedores.",
+   "title": "UI/UX Designer",
+   "title_pt": "UI/UX Designer (redesign de site)",
+   "tools": [
+    "Figma"
+   ],
+   "url": "https://jobs.ashbyhq.com/pragmatike/a8050eac-6ccf-498f-81dd-12b96fe466c9",
+   "work_lang": "inglês"
+  },
+  {
+   "id": "cf90aaa6047b",
+   "apply": "Candidatura pelo botão \"Quero me candidatar\" na página da vaga na Sólides.",
+   "area": "uiux",
+   "checked": "2026-12-06",
+   "company": "Gesuas",
+   "contract": "clt",
+   "elig": "br",
+   "found": "2026-12-06",
+   "lang": "pt",
+   "location": "Brasil",
+   "mode": "remoto",
+   "note": "100% remoto, jornada integral. Exige experiência prévia liderando designers.",
+   "posted": "2026-11-27",
+   "reqs": [
+    "Experiência em UX/UI Design e Design Thinking",
+    "Liderança de designers, formal ou como referência técnica",
+    "Interfaces, wireframes e protótipos no Figma",
+    "Análise de dados e pesquisas com usuários",
+    "Trabalho com times de produto e desenvolvimento"
+   ],
+   "source": "Remote Rocketship",
+   "summary_pt": "Coordenar o time de UX de uma plataforma de gestão da assistência social para prefeituras, liderando designers e garantindo usabilidade nas entregas.",
+   "title": "Coordenador de UX/Design - 100% Remoto",
+   "title_pt": "Coordenador(a) de UX/Design",
+   "tools": [
+    "Figma"
+   ],
+   "url": "https://gesuas.vagas.solides.com.br/vaga/959409",
    "work_lang": "português"
   }
  ]
